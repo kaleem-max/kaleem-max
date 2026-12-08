@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Kaleem Profile Banner</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Noto+Nastaliq+Urdu:wght@500;600&display=swap"
+    rel="stylesheet"
+  />
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html,
+    body {
+      width: 2560px;
+      height: 640px;
+      overflow: hidden;
+      background: transparent;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: geometricPrecision;
+    }
+
+    .frame {
+      width: 2560px;
+      height: 640px;
+      padding: 18px;
+      background: transparent;
+    }
+
+    .card {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      background-color: #0B1020;
+      background-image:
+        linear-gradient(to right, rgba(244, 241, 234, 0.035) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(244, 241, 234, 0.035) 1px, transparent 1px);
+      background-size: 48px 48px;
+      border-radius: 18px;
+      border: 1.5px solid rgba(231, 179, 79, 0.28);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 116px;
+      overflow: hidden;
+    }
+
+    .left {
+      max-width: 1480px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      z-index: 2;
+    }
+
+    .name {
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-weight: 600;
+      font-size: 92px;
+      letter-spacing: -0.025em;
+      line-height: 1.08;
+      color: #F4F1EA;
+      margin-bottom: 24px;
+    }
+
+    .lead {
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-weight: 400;
+      font-size: 38px;
+      line-height: 1.32;
+      color: #F4F1EA;
+      opacity: 0.94;
+      margin-bottom: 18px;
+    }
+
+    .sub {
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-weight: 400;
+      font-size: 27px;
+      line-height: 1.35;
+      color: #8A94A6;
+    }
+
+    .right {
+      position: relative;
+      min-width: 540px;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding-right: 16px;
+      z-index: 2;
+    }
+
+    .glow {
+      position: absolute;
+      width: 540px;
+      height: 400px;
+      top: 46%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      border-radius: 50%;
+      background: radial-gradient(
+        ellipse at center,
+        rgba(231, 179, 79, 0.13) 0%,
+        rgba(231, 179, 79, 0.04) 44%,
+        rgba(11, 16, 32, 0) 70%
+      );
+      pointer-events: none;
+    }
+
+    .urdu {
+      position: relative;
+      z-index: 1;
+      font-family: "Noto Nastaliq Urdu", serif;
+      font-weight: 600;
+      font-size: 132px;
+      line-height: 1.7;
+      color: #E7B34F;
+      padding: 0 36px;
+      margin-top: -58px;
+      margin-bottom: 92px;
+      unicode-bidi: isolate;
+    }
+
+    .rule {
+      position: relative;
+      z-index: 1;
+      width: 172px;
+      height: 1px;
+      background: rgba(231, 179, 79, 0.36);
+      margin-bottom: 18px;
+    }
+
+    .caption {
+      position: relative;
+      z-index: 1;
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-weight: 400;
+      font-size: 23px;
+      letter-spacing: 0.04em;
+      color: #8A94A6;
+    }
+  </style>
+</head>
+<body>
+  <div class="frame">
+    <div class="card">
+      <div class="left">
+        <h1 class="name">Kaleem</h1>
+        <p class="lead">I build small AI tools that run on ordinary laptops.</p>
+        <p class="sub">Careful small models. Urdu and Arabic documents.</p>
+      </div>
+      <div class="right">
+        <div class="glow"></div>
+        <div class="urdu" dir="rtl" lang="ur">قلم</div>
+        <div class="rule"></div>
+        <p class="caption">Qalam. The pen.</p>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
